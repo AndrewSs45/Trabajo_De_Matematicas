@@ -1,1 +1,0 @@
-# Trabajo_De_Matematicas
