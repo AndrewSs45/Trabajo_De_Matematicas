@@ -1,0 +1,20 @@
+.game-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: linear-gradient(180deg, #e3f6ff 0%, #fffbe7 100%);
+    overflow: hidden;
+}
+
+.game-canvas {
+    display: block;
+    margin: 0;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1;
+    background: rgba(255,255,255,0.7);
+    box-shadow: 0 0 32px #b2ebf2;
+}
